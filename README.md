@@ -5,6 +5,8 @@ Free practice files and commands for the AgriWorldX YouTube tutorials on bioinfo
 | Tutorial | Folder |
 |---|---|
 | FastQC + fastp: RNA-seq quality control, step by step | [S02-fastqc-fastp](S02-fastqc-fastp) |
+| DESeq2 in RStudio: RNA-seq differential expression, step by step (heat-stressed broilers) | [S03-deseq2](S03-deseq2) |
+| PLINK GWAS: reproduce a real cattle study, step by step (Manhattan plot in R) | [S07-plink-gwas](S07-plink-gwas) |
 
 More tutorials are coming. Subscribe on YouTube: [@AgriworldX](https://www.youtube.com/@AgriworldX)
 
